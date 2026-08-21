@@ -1,16 +1,18 @@
-## Hi there 👋
+#👋 Привет. Я студент и начинающий специалист по информационной безопасности
 
-<!--
-**kostya1962/kostya1962** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔍 Интересуюсь веб-безопасностью, обучаюсь в ВУЗе на соответствующем направлении
+🛠️ Умею писать скриптовые инструменты на Python
+📄 Мои сертификаты: --
 
-Here are some ideas to get you started:
+## 🧰 Навыки
+- Разведка: Nmap, Subfinder, ffuf
+- Эксплуатация: Burp Suite, SQLMap, Metasploit
+- Скриптинг: Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Мои последние проекты
+- [WebSite - Go+Vue.js](https://github.com/kostya1962/webdev-mySite-fullStack): fullstack веб-сайт, имитирующий функционал ювелирного интернет-магазина
+- [Fron-end interdace](https://github.com/kostya1962/prac2025_weatherForecast): веб-интерфейс для отображения прогноза погоды, получаемого через API
+- [Cyberimmunity](https://github.com/kostya1962/Cyberimmunity): постановка целей информационной безопасности для книжного интернет-магазина, разработка модели кибериммунного книжного интернет-магазина
+
+## 📫 Контакты
+- Telegram: @KostyatuK
